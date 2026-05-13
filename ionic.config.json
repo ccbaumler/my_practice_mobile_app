@@ -1,5 +1,7 @@
 {
   "name": "my_practice_app",
-  "integrations": {},
+  "integrations": {
+    "capacitor": {}
+  },
   "type": "react-vite"
 }
